@@ -142,6 +142,10 @@ h1 {
     object-fit: contain;
 }
 
+.icon[src$="/github.png"] {
+    filter: var(--github-icon-filter);
+}
+
 .navButtons {
     display: flex;
     gap: 2.5em;
@@ -253,7 +257,7 @@ h1 {
     white-space: nowrap;
     font-size: 1.2em;
     font-weight: 300;
-    color: #7a4a00;
+    color: var(--announcement-col);
     padding: 0 2em;
 }
 

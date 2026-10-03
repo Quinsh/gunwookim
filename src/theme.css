@@ -1,0 +1,66 @@
+@property --background-col {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #f7f7f7;
+}
+
+@property --text-col {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #31393c;
+}
+
+@property --gray {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #8b8b8b;
+}
+
+@property --link-col {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #3296f4;
+}
+
+@property --surface-col {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #f7f7f7;
+}
+
+@property --border-col {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #31393c1f;
+}
+
+:root {
+    color-scheme: light;
+    --surface-col: #f7f7f7;
+    --border-col: #31393c1f;
+    --pronunciation-col: var(--text-col);
+    --announcement-col: #7a4a00;
+    --github-icon-filter: none;
+    transition: --background-col 650ms ease, --text-col 650ms ease,
+        --gray 650ms ease, --link-col 650ms ease,
+        --surface-col 650ms ease, --border-col 650ms ease;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --background-col: #101112;
+    --text-col: #ececea;
+    --pronunciation-col: var(--text-col);
+    --gray: #a6a8aa;
+    --link-col: #82bfff;
+    --surface-col: #191b1d;
+    --border-col: #ffffff30;
+    --announcement-col: #ffe09b;
+    --github-icon-filter: invert(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        transition: none;
+    }
+}

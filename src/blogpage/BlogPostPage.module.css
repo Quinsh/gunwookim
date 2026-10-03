@@ -6,6 +6,7 @@
 
 .inner {
     width: 50vw;
+    max-width: 100%;
     margin: 0 auto;
 }
 
@@ -31,7 +32,7 @@
 }
 
 .backButton {
-    position: fixed;
+    position: absolute;
     top: 1.2em;
     left: 1.2em;
     z-index: 1000;

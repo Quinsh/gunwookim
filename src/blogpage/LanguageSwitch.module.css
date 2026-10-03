@@ -1,0 +1,33 @@
+.switch {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.25em;
+    margin-bottom: 1.5em;
+}
+
+.switch button {
+    padding: 0.45em 0.8em;
+    min-height: 44px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-col);
+    font: inherit;
+    font-size: 0.85em;
+    cursor: pointer;
+}
+
+.switch button[aria-pressed="true"] {
+    border-color: var(--gray);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.switch button:hover {
+    color: var(--link-col);
+}
+
+.switch button:focus-visible {
+    outline: 2px solid var(--link-col);
+    outline-offset: 2px;
+}

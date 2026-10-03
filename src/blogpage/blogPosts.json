@@ -9,6 +9,36 @@
       "The first ever stock that I purchased after studying the basics was 035720 (Kakao Corp.) in KOSPI (Korean Stock Exchange) around 2022. But I haven't realized that KOSPI is ass and it moves either horizontally or in circles. I think I bought ~$1000 just to record -10% after 2 years and I got demotivated and stopped doing stocks for a while (actually it's still negative as of 2026 if I kept it lol). It only got more serious during my later years of college, when I started realizing that wealth can only be achieved with either: start-up, franchise, or investment, and I have no option other than investment, so I better start being good at investing from my early age.",
       "As of now, after outperforming Nasdaq for quite some time, (about XXX% more than NQ / per year) it seems like I'm starting to understand the stock market a bit. But it's still hard. Lately, I have been analyzing the market geometry and decoding the math behind the market more than doing ordinary company research. I'll talk about this more on a different post.",
       "In Grinnell College, I met cool people who are managing half-million to millions and shared ideas on investments (and I persuaded one of them to invest in HIMS, which dropped 70% after their purchase lol). It seems like this college has a lot of people interested in stocks. I'm currently transferring to Columbia University to study Operations Research, basically math – Stochastic Calculus, Optimization, Markov Chains, Brownian Motions, etc – and hopefully I encounter motivating people with shared interests during my journey there."
-    ]
+    ],
+    "translations": {
+      "ko": {
+        "content": [
+          "2020년 코로나가 터졌을 때 항공 여행 수요가 급격히 줄어드는 걸 봤다. 2020년 3월 나스닥은 무려 30%나 하락했고 VIX는 85까지 치솟았다. 항공사 주식, 아니 사실 모든 주식을 살 기회라는 걸 알았다. 하지만 나는 막 고등학교에 입학한 참이었고 주식 계좌도 없었다. 몇 년 뒤 고등학교를 졸업하고 돌아보니, 그때가 정말 엄청난 저가 매수 기회였다는 걸 깨달았다. 10년에 한 번 올까 말까 한 기회를 놓쳤다는 후회가 너무 커서 주식 공부를 시작했다.",
+          "기초를 공부하고 처음 산 주식은 2022년쯤 코스피의 035720, 카카오였다. 그런데 그때는 코스피가 영 별로고, 횡보하거나 제자리만 맴돈다는 걸 몰랐다. 아마 1,000달러 정도 샀는데 2년 뒤 수익률이 -10%였다. 의욕이 꺾여서 한동안 주식을 그만뒀다. 사실 계속 들고 있었으면 2026년인 지금도 마이너스다 ㅋㅋ. 대학교 고학년이 되어서야 좀 더 진지하게 시작했다. 부를 쌓는 방법은 창업, 프랜차이즈, 투자 중 하나라는 생각이 들었고, 나에게는 투자 말고는 선택지가 없으니 어릴 때부터 투자를 잘해야겠다고 마음먹었다.",
+          "지금은 꽤 오랫동안 나스닥을 웃도는 수익률을 내고 나니(NQ 대비 연간 약 XXX% 더 높은 수익률), 주식시장을 조금은 이해하기 시작한 것 같다. 그래도 여전히 어렵다. 요즘은 일반적인 기업 분석보다는 시장의 기하학적 구조를 분석하고 그 뒤에 있는 수학을 해독하는 데 더 많은 시간을 쓰고 있다. 이 얘기는 다른 글에서 더 해보려고 한다.",
+          "그리넬 칼리지에서 50만 달러부터 수백만 달러까지 운용하는 멋진 사람들을 만나 투자 아이디어를 나눴다. 그중 한 명에게는 HIMS에 투자하라고 설득했는데, 그 사람이 사고 나서 70%나 떨어졌다 ㅋㅋ. 이 학교에는 주식에 관심 있는 사람이 많은 것 같다. 지금은 컬럼비아 대학교로 편입해서 Operations Research를 공부하려고 한다. 쉽게 말해 확률미적분, 최적화, 마르코프 체인, 브라운 운동 같은 수학이다. 그곳에서도 비슷한 관심사를 가지고 서로 동기부여가 되는 사람들을 만나길 바란다."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "blog-2",
+    "title": "Ulysses Contract",
+    "date": "2026/10/02",
+    "summary": "-",
+    "content": [
+      "영화 '오디세이'에서 오디세우스가 세이렌의 협곡을 지나면서 노래에 유혹되서 바다로 빠지지 않기 위해 자기 자신을 밧줄로 기둥에 묶는 장면이 나온다. 이걸 율리시스 계약이라 부른다; 참 인상적이다. 미래의 유혹이나 충동에 빠져 이성을 잃는 상황을 원칙적으로, 강제적으로, 물리적으로 제한시키는 율리리스 계약은 트레이딩에서 필수적이다. 생각해보면 나는 대게 두 가지 상황에 마치 세이렌의 노래를 들은 것 처럼 홀릴때가 있다. 눈여겨보고 있던 주식 가격이 크게 올라가서 충동적으로 진입을 할때, 그리고 가격이 급락할시 손절을 할때. 아무리 복기를 하고, 미리 생각을 해놔도, 세이렌의 노래를 들은 것 처럼 차트를 보면 순간적인 유혹을 참지 못하게 된다. 그래서 매일같이 장이 열리기 전, 세이렌의 해협을 건너는 마인드로 나 자신을 제한시킬 원칙을 복기하고 장을 맞이한다. 내가 쓰는 방법은 다음과 같이 5가지다.",
+      "첫번째는 지정가 주문을 적극 활용하는 것이다; 특히 피보나치 0.5/0.618부근에서 리밋오더나, 전저점을 깨는 구간에 매수 주문을 해두면 잘 먹힐때가 많다 (이렇게 하면 매수 수량과 그에 따른 리스크를 생각하고 더 천천히 계획할 수 있어서 좋다). 두번째는 매매 횟수를 일부러 제한하는 것이다. 내가 한가지 깨닳은 것이 있다면, 내가 운영하던 두 계좌 중, 매매를 천천히 덜 하던 계좌가 수익률이 훨씬 좋았다. 이 계좌에선 원칙적으로 일주일에 3번 이상 거래를 안했고, 그렇기에 거래 하나하나를 많이 고민한 후 할 수 있었던 것 같다. 셋째는, 내가 유리한 시간에만 매매한다. NQ선물은 9:30반에 장 열리고 30분동안은 움직임이 너무 빨라서 보통 지켜보는걸로 한다. 주식 매수는 장열리기 전이나 장 마감 30분전부터 종가매수를 한다 (장열리기 전에 매수를 해도 되는 케이스는 아직 많이 안오른 주식들만); 프리장에 많이 오르는 주식은 안한다. 넷째, 매수하기 전 매수 이유와, 어느 미래 시점에 이 이유가 무효화 될것인지 미리 생각 해둔다. 이걸 할 수 있기 위해선 보통 이런 양상의 움직임이 나온 후엔 어떤 식으로 진행이 되는지 과거 기록이 머리속에 있어야 한다. 그리고 마지막으로 매매를 하기 전, 내가 확실히 아는 패턴인지, 모르겠는지 다시한번 솔직히 구별을 한다. 모르겠는데, 돈을 벌어야 한다는 압박감에 포지션을 들어가게 되면 결과는 안좋다.",
+      "또한가지 주식을 할때 중요한건, 지수의 장기 중단기 단기 움직임을 파악하는 것이다. 이번주에 조심해야 하는 신호를 보내고 있으면, 아예 통째로 매매를 스킵하고 현금만 가지고 있는다 (하락할 수 있는 구간을 통째로 삭제시켜 버리는 것 이다). 시장에는 하락을 빠르게 눈치채고 숏헷징을 하거나 빠르게 현금을 사는 시간의 마술사들이 있다. 이런 사람들은 남들이 물리는 타이밍이나 모든 주식이 폭락하기 직전 빠르게 눈치채고 빠져 나가서 시간 기회비용을 번다."
+    ],
+    "translations": {
+      "en": {
+        "content": [
+          "In the movie 'The Odyssey,' there is a scene where Odysseus has himself tied to a mast with ropes so he won't be lured into the sea by the Sirens' song as he passes through their strait. This is called a Ulysses contract, and I find it striking. A Ulysses contract uses rules, force, and physical constraints to keep your future self from losing reason to temptation or impulse. It is essential in trading. Thinking about it, there are usually two situations where I become spellbound, as if I've heard the Sirens' song: when a stock I've been watching surges and I impulsively enter a position, and when the price plunges and I cut my losses. No matter how much I review my trades or think ahead, the moment I look at a chart, I struggle to resist the temptation. So every day before the market opens, I review the rules that will constrain me, approaching the session as if I'm about to cross the Sirens' strait. Here are the five methods I use.",
+          "First, I make active use of limit orders. Placing limit orders around the 0.5/0.618 Fibonacci levels, or buy orders where the price breaks below a previous low, often works well for me. This gives me time to plan more carefully and consider the position size and the risk that comes with it. Second, I deliberately limit how often I trade. One thing I've learned is that, of the two accounts I managed, the one where I traded less and took things more slowly had much better returns. My rule for that account was to trade no more than three times a week, which made me think carefully about each trade. Third, I trade only at times that work in my favor. NQ futures move too fast during the first 30 minutes after the 9:30 open, so I usually just watch. I buy stocks before the market opens or during the last 30 minutes into the close. Buying before the open is only an option for stocks that haven't already risen much; I avoid stocks that have surged in premarket trading. Fourth, before buying, I think through why I'm buying and what future event would invalidate that reason. To do this, I need to have past examples in mind of how similar price movements typically played out. Finally, before making a trade, I honestly ask myself whether this is a pattern I truly know or one I don't understand. When I enter a position I don't understand because I feel pressured to make money, the result is bad.",
+          "Another important part of trading stocks is understanding the index's long-, medium-to-short-, and short-term movements. If it is sending warning signals for the week, I skip trading altogether and hold only cash, effectively cutting out the entire period when prices could fall. There are magicians of timing in the market who spot declines early and quickly hedge with shorts or move into cash. They notice what is happening and get out just before others get trapped or stocks plunge, saving themselves the opportunity cost of time."
+        ]
+      }
+    }
   }
 ]
