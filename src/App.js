@@ -7,7 +7,7 @@ import Education from "./mainpage/Education";
 import BlogPage from "./blogpage/BlogPage";
 import BlogPostPage from "./blogpage/BlogPostPage";
 import { getSavedLanguage, LANGUAGE_STORAGE_KEY } from "./blogpage/blogLanguage";
-import SiteHeader from "./SiteHeader";
+import Sidebar from "./Sidebar";
 
 const BLOG_ROUTE = "#/blog";
 const BLOG_POST_PREFIX = "#/blog/";
@@ -72,7 +72,7 @@ function App() {
     content = <BlogPostPage slug={route.slug} language={language} onLanguageChange={changeLanguage} />;
   } else {
     content = (
-      <main>
+      <main className="portfolio">
         <Title />
         <Projects />
         <WorkExperience />
@@ -83,12 +83,14 @@ function App() {
 
   return (
     <div className="site-shell">
-      <SiteHeader route={route} onNavigate={navigate} />
-      {content}
-      <footer>
-        <span>Gun Woo (Kai) Kim</span>
-        <a href="#/" onClick={(event) => navigate(event, "#/")}>Home</a>
-      </footer>
+      <Sidebar route={route} onNavigate={navigate} />
+      <div className="site-content">
+        {content}
+        <footer>
+          <span>Gun Woo (Kai) Kim</span>
+          <a href="#/" onClick={(event) => navigate(event, "#/")}>Home</a>
+        </footer>
+      </div>
     </div>
   );
 }

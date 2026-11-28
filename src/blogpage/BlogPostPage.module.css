@@ -1,6 +1,6 @@
 .page { max-width: 43rem; margin-inline: auto; min-height: 65vh; padding: 1.5rem 0 2rem; }
 .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
-.toolbar a { font: .875rem var(--mono); }
+.toolbar a { font: var(--small-text) var(--mono); }
 .page h1 { font-size: var(--page-title); letter-spacing: -.035em; margin-bottom: 1rem; }
 .page article p { line-height: 1.7; margin-top: 1rem; }
 .page article time { display: block; margin-bottom: 1rem; }
