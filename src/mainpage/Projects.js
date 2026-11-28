@@ -48,7 +48,7 @@ const Projects = () => {
     return (
         <section id="projects" className="portfolio-section">
             <h2>Projects</h2>
-            <ul className="project-grid">
+            <ul className="project-list">
                 {projects.map(project => (
                     <li key={project.title}><ProjectCard {...project} /></li>
                 ))}

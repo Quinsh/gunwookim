@@ -7,7 +7,7 @@ import { labels, localizePost } from "./blogLanguage";
 const BlogPage = ({ language, onLanguageChange }) => {
   return (
     <main className={styles.page} lang={language}>
-      <section className={styles.inner}>
+      <section>
         <div className={styles.heading}>
           <h1>{labels[language].blog}</h1>
           <LanguageSwitch language={language} onLanguageChange={onLanguageChange} />
