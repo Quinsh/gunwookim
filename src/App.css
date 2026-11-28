@@ -22,7 +22,7 @@ footer {
 .pronunciation { margin-top: .35rem; color: var(--muted); font: var(--small-text)/1.5 var(--mono); }
 .intro { max-width: 36rem; margin-top: 1.25rem; }
 .intro p + p { margin-top: .4rem; }
-.contact { display: grid; gap: .35rem; margin-top: 1rem; }
+.contact { display: grid; gap: .35rem; margin-top: 1.5rem; }
 .contact > div { display: grid; grid-template-columns: 5.25rem 1fr; align-items: baseline; }
 .contact dt, .meta { color: var(--muted); font: var(--meta-text)/1.6 var(--mono); }
 .profile-links { display: flex; flex-wrap: wrap; gap: .15rem .9rem; }
