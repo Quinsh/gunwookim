@@ -1,211 +1,59 @@
-html {
-    scroll-behavior: smooth;
+.site-shell {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  width: min(76rem, calc(100% - 4rem));
+  margin-inline: auto;
+  padding-top: clamp(4rem, 7vw, 6rem);
 }
-
-.site-content {
-    position: relative;
-    margin-left: 13rem;
-    padding: 0 1.5rem;
-    min-width: 0;
+.site-content { min-width: 0; }
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 1rem;
+  font: var(--small-text)/1.5 var(--mono);
 }
-
-#projects, #work-experience, #education {
-    scroll-margin-top: 2rem;
+.portfolio { display: grid; gap: clamp(3rem, 6vw, 5rem); }
+.profile, #projects { margin-bottom: clamp(2rem, 4vw, 4rem); }
+.profile h1 { font-size: var(--page-title); letter-spacing: -.035em; }
+.profile h1 em { font-weight: 400; }
+.pronunciation { margin-top: .35rem; color: var(--muted); font: var(--small-text)/1.5 var(--mono); }
+.intro { max-width: 36rem; margin-top: 1.25rem; }
+.intro p + p { margin-top: .4rem; }
+.contact { display: grid; gap: .35rem; margin-top: 1.5rem; }
+.contact > div { display: grid; grid-template-columns: 5.25rem 1fr; align-items: baseline; }
+.contact dt, .meta { color: var(--muted); font: var(--meta-text)/1.6 var(--mono); }
+.profile-links { display: flex; flex-wrap: wrap; gap: .15rem .9rem; }
+.profile-links a { display: inline-flex; align-items: center; gap: .35rem; }
+.profile-links img { object-fit: contain; }
+.portfolio-section { border-top: 1px solid var(--ink); padding-top: 1.25rem; scroll-margin-top: 1rem; }
+.portfolio-section h2 { font-size: var(--section-title); letter-spacing: -.02em; margin-bottom: 1rem; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.5rem; }
+.project-image { display: block; }
+.project-image img { display: block; width: 100%; aspect-ratio: 1.96; object-fit: cover; object-position: center top; background: #202020; }
+.project-meta { display: flex; justify-content: space-between; gap: .5rem; margin-block: .85rem .4rem; }
+.project h3, .cv-row h3 { font-size: var(--entry-title); letter-spacing: -.01em; }
+.project h3 a { text-decoration: none; }
+.project h3 a:hover { text-decoration: underline; }
+.project p { margin: .6rem 0 .75rem; max-width: 58ch; }
+.project-source { font: var(--small-text)/1.5 var(--mono); }
+.cv-row { display: grid; grid-template-columns: minmax(10rem, 1fr) 3fr; gap: 2rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+.cv-row > .meta { margin-top: .35rem; }
+.cv-heading { display: flex; align-items: center; gap: .65rem; }
+.cv-heading img { object-fit: contain; flex: none; }
+.cv-row .role { margin: .35rem 0 .7rem; }
+.cv-description { max-width: 68ch; }
+footer { border-top: 1px solid var(--ink); margin: 3rem 0 1rem; }
+@media (max-width: 54rem) {
+  .site-shell { display: block; width: calc(100% - 2.5rem); padding-top: 1.5rem; }
+  .profile { padding-top: 2.5rem; }
+  .portfolio-section { scroll-margin-top: 5rem; }
 }
-
-@media (max-width: 1100px) {
-    .site-content {
-        margin-left: 0;
-        padding: 0;
-    }
-
-    #projects, #work-experience, #education {
-        scroll-margin-top: 8rem;
-    }
+@media (max-width: 760px) {
+  .cv-row { grid-template-columns: 1fr; gap: .5rem; }
 }
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-body {
-    font-family: 'Song Myung', serif;
-    font-weight: 500;
-    background-color: var(--background-col);
-    color: var(--text-col);
-    font-size: var(--font-size-base);
-}
-
-a {
-    color: var(--text-col);
-    font-size: var(--font-size-link);
-}
-a:hover {
-    /* background: linear-gradient(120deg, var(--gradient-red), var(--gradient-yellow), var(--gradient-green), var(--gradient-cyan), var(--gradient-pink));
-    background-size: 300% 300%;
-    animation: shine 10s ease-in-out infinite, colorChange 10s linear infinite;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent; */
-    color: var(--link-col);
-}
-
-#shining {
-  font-style: normal;
-  background: linear-gradient(120deg, var(--gradient-red), var(--gradient-yellow), var(--gradient-green), var(--gradient-cyan), var(--gradient-pink));
-  background-size: 300% 300%;
-  animation: shine 30s ease-in-out infinite, colorChange 10s linear infinite;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-#underline {
-  font-style: normal;
-  text-decoration: underline;
-}
-
-@keyframes shine {
-    0% { background-position: 300% center; }
-    100% { background-position: -300% center; }
-}
-
-@keyframes colorChange {
-    0%, 100% { color: var(--gradient-red); }
-    20% { color: var(--gradient-yellow); }
-    40% { color: var(--gradient-green); }
-    60% { color: var(--gradient-cyan); }  
-    80% { color: var(--gradient-pink); }
-}
-
-@media (max-width: 768px) {
-    body {
-        font-size: var(--font-size-mobile);
-    }
-}
-
-.poppins-thin {
-    font-family: "Poppins", sans-serif;
-    font-weight: 100;
-    font-style: normal;
-  }
-  
-  .poppins-extralight {
-    font-family: "Poppins", sans-serif;
-    font-weight: 200;
-    font-style: normal;
-  }
-  
-  .poppins-light {
-    font-family: "Poppins", sans-serif;
-    font-weight: 300;
-    font-style: normal;
-  }
-  
-  .poppins-regular {
-    font-family: "Poppins", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-  }
-  
-  .poppins-medium {
-    font-family: "Poppins", sans-serif;
-    font-weight: 500;
-    font-style: normal;
-  }
-  
-  .poppins-semibold {
-    font-family: "Poppins", sans-serif;
-    font-weight: 600;
-    font-style: normal;
-  }
-  
-  .poppins-bold {
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    font-style: normal;
-  }
-  
-  .poppins-extrabold {
-    font-family: "Poppins", sans-serif;
-    font-weight: 800;
-    font-style: normal;
-  }
-  
-  .poppins-black {
-    font-family: "Poppins", sans-serif;
-    font-weight: 900;
-    font-style: normal;
-  }
-  
-  .poppins-thin-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 100;
-    font-style: italic;
-  }
-  
-  .poppins-extralight-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 200;
-    font-style: italic;
-  }
-  
-  .poppins-light-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 300;
-    font-style: italic;
-  }
-  
-  .poppins-regular-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 400;
-    font-style: italic;
-  }
-  
-  .poppins-medium-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 500;
-    font-style: italic;
-  }
-  
-  .poppins-semibold-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 600;
-    font-style: italic;
-  }
-  
-  .poppins-bold-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    font-style: italic;
-  }
-  
-  .poppins-extrabold-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 800;
-    font-style: italic;
-  }
-  
-  .poppins-black-italic {
-    font-family: "Poppins", sans-serif;
-    font-weight: 900;
-    font-style: italic;
-  }
-  
-.font-sans {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-}
-.font-korean {
-    font-family: 'Hahmlet', 'Inter', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-}
-.font-korean-serif {
-    font-family: 'Song Myung', serif;
-}
-.font-display {
-    font-family: 'Inter', system-ui, sans-serif;
-}
-.font-elegant {
-    font-family: 'Hahmlet', 'Inter', sans-serif;
+@media (max-width: 600px) {
+  .project-grid { grid-template-columns: 1fr; }
 }

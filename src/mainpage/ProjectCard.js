@@ -1,32 +1,16 @@
-import React from 'react';
-import styles from './ProjectCard.module.css';
-
-const ProjectCard = ({ title, languages, date, description, projectLink, image }) => {
-    return (
-        <a
-            href={projectLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.card}
-            aria-label={`${title} — open project`}
-        >
-            <div className={styles.thumb}>
-                <img src={image} alt="" loading="lazy" decoding="async" />
-            </div>
-            <div className={styles.body}>
-                <h3 className={styles.title}>{title}</h3>
-                <p className={styles.meta}>
-                    <span>{languages}</span>
-                    <span className={styles.metaSep} aria-hidden="true">
-                        ·
-                    </span>
-                    <span>{date}</span>
-                </p>
-                <p className={styles.description}>{description}</p>
-                <span className={styles.cta}>View project →</span>
-            </div>
-        </a>
-    );
-};
-
-export default ProjectCard;
+export default function ProjectCard({ title, languages, date, description, projectLink, image, imageAlt }) {
+  return (
+    <article className="project">
+      <a className="project-image" href={image} aria-label={`Open full screenshot of ${title}`}>
+        <img src={image} alt={imageAlt} decoding="async" />
+      </a>
+      <div className="project-meta meta">
+        <span>{languages}</span>
+        <time dateTime={date.replaceAll('/', '-')}>{date}</time>
+      </div>
+      <h3><a href={projectLink}>{title}</a></h3>
+      <p>{description}</p>
+      <a className="project-source" href={projectLink} aria-label={`Source code for ${title}`}>Source code</a>
+    </article>
+  );
+}

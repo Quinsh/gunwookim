@@ -69,7 +69,7 @@ test('keeps language selection working when browser storage is unavailable', () 
   expect(screen.getByRole('heading', { name: blogPosts[0].title })).toBeInTheDocument();
 });
 
-test('sidebar opens home sections from a post and can return to the blog', () => {
+test('main navigation opens home sections from a post and can return to the blog', () => {
   navigate('#/blog/blog-1');
   render(<App />);
   const navigation = within(screen.getByRole('navigation', { name: 'Main navigation' }));
@@ -99,48 +99,14 @@ test('direct section links scroll to their destination after the home page rende
   expect(Element.prototype.scrollIntoView.mock.instances[0]).toBe(document.getElementById('education'));
 });
 
-test('theme button switches both ways on blog pages', () => {
+test('keeps a full screenshot and source link for every project', () => {
+  navigate('#projects');
   render(<App />);
-  fireEvent.click(screen.getByRole('button', { name: 'Switch to dark theme' }));
-  expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
-  navigate('#/blog/blog-1');
-  expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
-  fireEvent.click(screen.getByRole('button', { name: 'Switch to light theme' }));
-  expect(document.documentElement).toHaveAttribute('data-theme', 'light');
-});
-
-test('scrolling changes themes at section boundaries and preserves manual choices within a section', async () => {
-  navigate('#/');
-  render(<App />);
-  const positions = { projects: 1000, 'work-experience': 2000, education: 3000 };
-  for (const id of Object.keys(positions)) {
-    jest.spyOn(document.getElementById(id), 'getBoundingClientRect').mockImplementation(() => ({ top: positions[id] }));
+  const projects = within(document.getElementById('projects')).getAllByRole('article');
+  expect(projects).toHaveLength(4);
+  for (const project of projects) {
+    const image = within(project).getByRole('img');
+    expect(image.closest('a')).toHaveAttribute('href', image.getAttribute('src'));
+    expect(within(project).getByRole('link', { name: /Source code for/ })).toHaveAttribute('href', expect.stringContaining('https://github.com/'));
   }
-  const scroll = async () => {
-    await act(async () => {
-      fireEvent.scroll(window);
-      await new Promise(resolve => window.requestAnimationFrame(resolve));
-    });
-  };
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'light');
-  positions.projects = 100;
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
-  fireEvent.click(screen.getByRole('button', { name: 'Switch to light theme' }));
-  positions.projects = 50;
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'light');
-  fireEvent.click(screen.getByRole('button', { name: 'Switch to dark theme' }));
-  positions['work-experience'] = 100;
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'light');
-  fireEvent.click(screen.getByRole('button', { name: 'Switch to dark theme' }));
-  positions.education = 100;
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'light');
-  positions.education = 3000;
-  positions['work-experience'] = 2000;
-  await scroll();
-  expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
 });
