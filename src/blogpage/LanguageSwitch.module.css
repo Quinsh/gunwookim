@@ -1,14 +1,4 @@
-.switch { display: inline-flex; align-items: baseline; gap: .65rem; }
-.switch button {
-  background: transparent;
-  border: 0;
-  color: var(--link);
-  font: inherit;
-  font-size: .8125rem;
-  min-height: 1.75rem;
-  padding: 0;
-  text-decoration: underline;
-  text-underline-offset: .13em;
-  cursor: pointer;
-}
-.switch button[aria-pressed="true"] { font-weight: 700; text-decoration: none; color: var(--ink); }
+.switch { display: inline-flex; align-items: baseline; gap: .9rem; }
+.switch button { background: transparent; border: 0; color: var(--muted); font: .875rem/1.5 var(--mono); min-height: 44px; cursor: pointer; padding: .4rem 0; }
+.switch button[aria-pressed="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: .25em; color: var(--ink); }
+.switch button:hover { text-decoration: underline; }

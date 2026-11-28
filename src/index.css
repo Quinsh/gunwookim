@@ -1,21 +1,22 @@
 :root {
   color-scheme: light;
-  --ink: #171717;
-  --muted: #505050;
-  --rule: #c7c7c7;
-  --link: #153d82;
+  --ink: #181818;
+  --muted: #525252;
+  --rule: #c8c8c8;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   color: var(--ink);
-  background: #fff;
-  font-family: Verdana, Geneva, sans-serif;
+  background-color: #fff;
+  font: 100%/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: #fff; font-size: .875rem; line-height: 1.5; }
+body { margin: 0; background: #fff; }
 h1, h2, h3, p, dl, dd, ul { margin: 0; }
-h1, h2, h3 { line-height: 1.4; font-weight: 700; }
-h1 { font-size: 1rem; }
-h2 { font-size: .9375rem; }
-h3 { font-size: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; }
 ul { padding: 0; list-style: none; }
-a { color: var(--link); text-decoration: underline; text-underline-offset: .13em; }
-a:hover { color: var(--ink); }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+::selection { background: #202020; color: #fff; }
