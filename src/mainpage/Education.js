@@ -4,6 +4,7 @@ const Education = () => {
     const education = [
         {
             period: '2026 - 2028',
+            logo: 'columbia.png',
             school: (
                 <a href="https://www.engineering.columbia.edu/" target="_blank" rel="noopener noreferrer">
                     Columbia University
@@ -19,6 +20,7 @@ const Education = () => {
         },
         {
             period: '2023 - 2026',
+            logo: 'grinnell.png',
             school: (
                 <a href="https://www.grinnell.edu/" target="_blank" rel="noopener noreferrer">
                     Grinnell College
@@ -37,6 +39,7 @@ const Education = () => {
         },
         {
             period: '~ 2023',
+            logo: 'koreauniv.png',
             school: 'Korea University',
             degree: 'B.S. Computer Science',
             gpa: 'GPA: 4.00/4.00',
@@ -47,8 +50,8 @@ const Education = () => {
     return (
         <section id="education" className="portfolio-section">
             <h2>Education</h2>
-            {education.map(({ period, school, degree, gpa, description }) => (
-                <ResumeRow key={period} period={period} title={school} role={degree} detail={gpa}>
+            {education.map(({ period, school, degree, gpa, description, logo }) => (
+                <ResumeRow key={period} period={period} logo={logo} title={school} role={degree} detail={gpa}>
                     {description}
                 </ResumeRow>
             ))}

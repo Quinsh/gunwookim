@@ -4,6 +4,7 @@ const WorkExperience = () => {
     const experiences = [
         {
             period: '2026/06 - 2026/08',
+            logo: 'grinnell.png',
             company: 'Grinnell College',
             position: 'Researcher',
             location: 'Grinnell, IA',
@@ -15,6 +16,7 @@ const WorkExperience = () => {
         },
         {
             period: '2025/06 - 2025/08',
+            logo: 'caltech.png',
             company: 'Mathematics Research',
             position: 'Researcher',
             location: '',
@@ -26,6 +28,7 @@ const WorkExperience = () => {
         },
         {
             period: '2024/06 - 2024/08 (3mo)',
+            logo: 'btg.png',
             company: 'BTG Pactual',
             position: 'Full Stack Intern',
             location: 'Sao Paulo, Brazil',
@@ -40,8 +43,8 @@ const WorkExperience = () => {
     return (
         <section id="work-experience" className="portfolio-section">
             <h2>Work experience</h2>
-            {experiences.map(({ period, company, position, location, description }) => (
-                <ResumeRow key={period} period={period} title={company} role={position} detail={location}>
+            {experiences.map(({ period, company, position, location, description, logo }) => (
+                <ResumeRow key={period} period={period} logo={logo} title={company} role={position} detail={location}>
                     {description}
                 </ResumeRow>
             ))}

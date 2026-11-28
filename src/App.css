@@ -26,6 +26,8 @@
 .contact > div { display: grid; grid-template-columns: 5.25rem 1fr; align-items: baseline; }
 .contact dt, .meta { color: var(--muted); font: .8125rem/1.6 var(--mono); }
 .profile-links { gap: .15rem .9rem; }
+.profile-links a { display: inline-flex; align-items: center; gap: .35rem; }
+.profile-links img { object-fit: contain; }
 .portfolio-section { border-top: 1px solid var(--ink); padding: 1.5rem 0 3.75rem; scroll-margin-top: 1rem; }
 .portfolio-section h2 { font-size: clamp(2.1rem, 4vw, 3.1rem); letter-spacing: -.05em; margin-bottom: 1.5rem; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 2rem; }
@@ -39,6 +41,8 @@
 .project-source { font: .875rem/1.5 var(--mono); }
 .cv-row { display: grid; grid-template-columns: minmax(10rem, 1fr) 3fr; gap: 2rem; padding: 1.35rem 0; border-top: 1px solid var(--rule); }
 .cv-row > .meta { margin-top: .35rem; }
+.cv-heading { display: flex; align-items: center; gap: .65rem; }
+.cv-heading img { object-fit: contain; flex: none; }
 .cv-row .role { margin: .35rem 0 .7rem; }
 .cv-description { max-width: 68ch; }
 footer { border-top: 1px solid var(--ink); margin-bottom: 1rem; }
