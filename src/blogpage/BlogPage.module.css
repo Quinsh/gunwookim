@@ -1,96 +1,13 @@
-.page {
-    min-height: 100vh;
-    background-color: var(--background-col);
-    color: var(--text-col);
-}
-
-.inner {
-    width: min(680px, 88vw);
-    max-width: 100%;
-    margin: 0 auto;
-}
-
-.title {
-    margin: 0 0 2em;
-    font-size: 1em;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--gray);
-}
-
-.entryList {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.entryItem {
-    border-top: 1px solid var(--gray);
-}
-
-.entryItem:last-child {
-    border-bottom: 1px solid var(--gray);
-}
-
-.entryLink {
-    display: flex;
-    align-items: baseline;
-    gap: 1.2em;
-    padding: 0.7em 0;
-    color: inherit;
-    text-decoration: none;
-    transition: opacity 0.15s ease;
-}
-
-.entryLink:hover {
-    opacity: 0.5;
-}
-
-.entryId {
-    font-size: 0.78em;
-    color: var(--gray);
-    font-variant-numeric: tabular-nums;
-    flex-shrink: 0;
-    width: 1.8em;
-}
-
-.entryTitle {
-    flex: 1;
-    font-size: 0.95em;
-    font-weight: 400;
-}
-
-.entryDate {
-    font-size: 0.78em;
-    color: var(--gray);
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-    flex-shrink: 0;
-}
-
-.backButton {
-    position: absolute;
-    top: 1.2em;
-    left: 1.2em;
-    z-index: 1000;
-    color: var(--text-col);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    text-transform: lowercase;
-    transition: opacity 0.15s ease;
-}
-
-.backButton:hover {
-    opacity: 0.5;
-}
-
-@media (max-width: 768px) {
-    .entryTitle {
-        font-size: 0.9em;
-    }
-
-    .entryDate {
-        font-size: 0.75em;
-    }
+.page { min-height: 65vh; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.inner { max-width: 48rem; margin-inline: auto; }
+.heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 2rem; }
+.heading h1 { font-size: clamp(3rem, 7vw, 5rem); letter-spacing: -.055em; }
+.entryItem { border-top: 1px solid var(--rule); }
+.entryItem:last-child { border-bottom: 1px solid var(--rule); }
+.entryLink { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; padding-block: 1.1rem; text-decoration: none; }
+.entryLink:hover .entryTitle { text-decoration: underline; }
+.entryTitle { font: 1.45rem/1.35 var(--serif); }
+.entryLink time { white-space: nowrap; }
+@media (max-width: 480px) {
+  .entryLink { flex-direction: column; gap: .25rem; }
 }

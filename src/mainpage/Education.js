@@ -1,7 +1,4 @@
-import React from 'react';
-import styles from './Education.module.css';
-import EducationRow from './EducationRow';
-import Margin from '../Margin';
+import ResumeRow from "./ResumeRow";
 
 const Education = () => {
     const education = [
@@ -13,13 +10,12 @@ const Education = () => {
                 </a>
             ),
             degree: 'B.S. Operations Research',
-            gpa: 'GPA: -',
+            gpa: '',
             description: (
                 <>
                     Operations Research and Financial Engineering at Columbia SEAS.
                 </>
             ),
-            logo: process.env.PUBLIC_URL + '/images/companies/columbia.png'
         },
         {
             period: '2023 - 2026',
@@ -38,7 +34,6 @@ const Education = () => {
                     <u>CS:</u> 341 Automata Theory, 213 Operating Systems, 301 Algorithms, 207 OOP w/ Java, 151 Functional Programming
                 </>
             ),
-            logo: process.env.PUBLIC_URL + '/images/companies/grinnell.png'
         },
         {
             period: '~ 2023',
@@ -46,32 +41,19 @@ const Education = () => {
             degree: 'B.S. Computer Science',
             gpa: 'GPA: 4.00/4.00',
             description: '23학번 컴과. Dropped out.',
-            logo: process.env.PUBLIC_URL + '/images/companies/koreauniv.png'
         }
     ];
 
     return (
-        <div id="education" className={styles.root}>
-            <div className={styles.inner}>
-                <h2>Education</h2>
-                <div className={styles.onlyMobile}>(scroll row into view for details)</div>
-
-                {education.map((edu, index) => (
-                    <EducationRow
-                        key={index}
-                        period={edu.period}
-                        school={edu.school}
-                        degree={edu.degree}
-                        gpa={edu.gpa}
-                        description={edu.description}
-                        schoolLogo={edu.logo}
-                    />
-                ))}
-
-                <Margin size={3} />
-            </div>
-        </div>
+        <section id="education" className="portfolio-section">
+            <h2>Education</h2>
+            {education.map(({ period, school, degree, gpa, description }) => (
+                <ResumeRow key={period} period={period} title={school} role={degree} detail={gpa}>
+                    {description}
+                </ResumeRow>
+            ))}
+        </section>
     );
 };
 
-export default Education; 
+export default Education;

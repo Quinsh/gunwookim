@@ -1,19 +1,14 @@
 import { useEffect, useState } from "react";
 import Title from "./mainpage/Title";
 import "./App.css";
-import VerticalFlexbox from "./mainpage/VerticalFlexbox";
-import Margin from "./Margin";
 import Projects from "./mainpage/Projects";
 import WorkExperience from "./mainpage/WorkExperience";
 import Education from "./mainpage/Education";
 import BlogPage from "./blogpage/BlogPage";
 import BlogPostPage from "./blogpage/BlogPostPage";
 import { getSavedLanguage, LANGUAGE_STORAGE_KEY } from "./blogpage/blogLanguage";
-import Sidebar from "./Sidebar";
-import useScrollTheme from "./useScrollTheme";
-import "./theme.css";
+import SiteHeader from "./SiteHeader";
 
-const isMobile = window.innerWidth <= 768;
 const BLOG_ROUTE = "#/blog";
 const BLOG_POST_PREFIX = "#/blog/";
 
@@ -36,7 +31,6 @@ const getCurrentRoute = () => {
 function App() {
   const [route, setRoute] = useState(getCurrentRoute);
   const [language, setLanguage] = useState(getSavedLanguage);
-  const { theme, toggleTheme } = useScrollTheme(route.page === "home");
 
   const changeLanguage = (value) => {
     setLanguage(value);
@@ -79,28 +73,23 @@ function App() {
   } else {
     content = (
       <main>
-        {isMobile ? <Margin size={2}/> : <Margin size={3}/>}
-        <VerticalFlexbox>
-
-          <Title/>
-
-          <Margin size={3}/>
-
-          <Projects/>
-          <WorkExperience/>
-          <Education/>
-          <p>building website...</p>
-          <Margin size={3}/>
-        </VerticalFlexbox>
+        <Title />
+        <Projects />
+        <WorkExperience />
+        <Education />
       </main>
     );
   }
 
   return (
-    <>
-      <Sidebar route={route} onNavigate={navigate} theme={theme} onToggleTheme={toggleTheme} />
-      <div className="site-content">{content}</div>
-    </>
+    <div className="site-shell">
+      <SiteHeader route={route} onNavigate={navigate} />
+      {content}
+      <footer>
+        <span>Gun Woo (Kai) Kim</span>
+        <a href="#/" onClick={(event) => navigate(event, "#/")}>Home</a>
+      </footer>
+    </div>
   );
 }
 

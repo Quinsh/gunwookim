@@ -1,43 +1,22 @@
 :root {
-    /* Base Colors */
-    --background-col: #f7f7f7;
-    --text-col: #31393C;
-    --pronunciation-col: #31393C;
-    --link-col: #3296F4;
-    --gray: #8b8b8b;
-
-    /* Gradient Colors */
-    --gradient-red: #ffe4e1;
-    --gradient-yellow: #fff48f;
-    --gradient-green: #b1cb92;
-    --gradient-cyan: #bbf7ff;
-    --gradient-pink: #ffc5c0;
-
-    /* Font Sizes */
-    --font-size-base: 1em;
-    --font-size-mobile: 0.9em;
-    --font-size-title: 4.5em;
-    --font-size-title-mobile: 4.5em;
-    --font-size-subtitle: 2.5em;
-    --font-size-subtitle-mobile: 2em;
-    --font-size-pronunciation: 2em;
-    --font-size-pronunciation-mobile: 1.8em;
-    --font-size-section-heading: 1.8em;
-    --font-size-section-heading-mobile: 1.6em;
-    --font-size-description: 1em;
-    --font-size-description-mobile: 0.95em;
-    --font-size-link: 1em;
-}
-
-body {
-  margin: 0;
-  font-family: 'Song Myung', serif;
+  color-scheme: light;
+  --ink: #181818;
+  --muted: #525252;
+  --rule: #c8c8c8;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  color: var(--ink);
+  background-color: #fff;
+  font: 100%/1.55 var(--sans);
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background: var(--background-col);
 }
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+::selection { background: #202020; color: #fff; }
