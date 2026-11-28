@@ -4,7 +4,7 @@
   gap: clamp(2rem, 4vw, 4rem);
   width: min(76rem, calc(100% - 4rem));
   margin-inline: auto;
-  padding-top: 2rem;
+  padding-top: clamp(4rem, 7vw, 6rem);
 }
 .site-content { min-width: 0; }
 footer {
@@ -47,8 +47,8 @@ footer {
 .cv-description { max-width: 68ch; }
 footer { border-top: 1px solid var(--ink); margin: 3rem 0 1rem; }
 @media (max-width: 54rem) {
-  .site-shell { display: block; width: calc(100% - 2.5rem); padding-top: 0; }
-  .profile { padding-top: 1.25rem; }
+  .site-shell { display: block; width: calc(100% - 2.5rem); padding-top: 1.5rem; }
+  .profile { padding-top: 2.5rem; }
   .portfolio-section { scroll-margin-top: 5rem; }
 }
 @media (max-width: 760px) {
