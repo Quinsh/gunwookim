@@ -1,6 +1,6 @@
-.page { max-width: 43rem; margin-inline: auto; min-height: 65vh; padding: 2rem 0 4rem; }
-.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.page { max-width: 43rem; margin-inline: auto; min-height: 65vh; padding: 1.5rem 0 2rem; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .toolbar a { font: .875rem var(--mono); }
-.page h1 { font-size: clamp(2.5rem, 5.5vw, 4rem); letter-spacing: -.045em; margin-bottom: 1rem; }
-.page article p { font: 1.1875rem/1.75 var(--serif); margin-top: 1.25rem; }
-.page article time { display: block; margin-bottom: 2rem; }
+.page h1 { font-size: var(--page-title); letter-spacing: -.035em; margin-bottom: 1rem; }
+.page article p { line-height: 1.7; margin-top: 1rem; }
+.page article time { display: block; margin-bottom: 1rem; }

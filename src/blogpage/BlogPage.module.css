@@ -1,12 +1,12 @@
-.page { min-height: 65vh; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.page { min-height: 65vh; padding-block: 2rem; }
 .inner { max-width: 48rem; margin-inline: auto; }
-.heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 2rem; }
-.heading h1 { font-size: clamp(3rem, 7vw, 5rem); letter-spacing: -.055em; }
+.heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1rem; }
+.heading h1 { font-size: var(--page-title); letter-spacing: -.035em; }
 .entryItem { border-top: 1px solid var(--rule); }
 .entryItem:last-child { border-bottom: 1px solid var(--rule); }
-.entryLink { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; padding-block: 1.1rem; text-decoration: none; }
+.entryLink { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; padding-block: .8rem; text-decoration: none; }
 .entryLink:hover .entryTitle { text-decoration: underline; }
-.entryTitle { font: 1.45rem/1.35 var(--serif); }
+.entryTitle { font: var(--entry-title)/1.35 var(--serif); }
 .entryLink time { white-space: nowrap; }
 @media (max-width: 480px) {
   .entryLink { flex-direction: column; gap: .25rem; }
