@@ -16,13 +16,13 @@ footer {
   font: var(--small-text)/1.5 var(--mono);
 }
 .portfolio { display: grid; gap: clamp(3rem, 6vw, 5rem); }
+.profile, #projects { margin-bottom: clamp(2rem, 4vw, 4rem); }
 .profile h1 { font-size: var(--page-title); letter-spacing: -.035em; }
 .profile h1 em { font-weight: 400; }
 .pronunciation { margin-top: .35rem; color: var(--muted); font: var(--small-text)/1.5 var(--mono); }
-.profile-columns { display: grid; grid-template-columns: 1.55fr 1fr; align-items: start; gap: 2rem; margin-top: 1rem; }
-.intro { max-width: 36rem; }
+.intro { max-width: 36rem; margin-top: 1.25rem; }
 .intro p + p { margin-top: .4rem; }
-.contact { display: grid; gap: .65rem; padding-top: .25rem; }
+.contact { display: grid; gap: .35rem; margin-top: 1rem; }
 .contact > div { display: grid; grid-template-columns: 5.25rem 1fr; align-items: baseline; }
 .contact dt, .meta { color: var(--muted); font: var(--meta-text)/1.6 var(--mono); }
 .profile-links { display: flex; flex-wrap: wrap; gap: .15rem .9rem; }
@@ -52,8 +52,6 @@ footer { border-top: 1px solid var(--ink); margin: 3rem 0 1rem; }
   .portfolio-section { scroll-margin-top: 5rem; }
 }
 @media (max-width: 760px) {
-  .profile-columns { grid-template-columns: 1fr; gap: 1.5rem; }
-  .contact { gap: .35rem; }
   .cv-row { grid-template-columns: 1fr; gap: .5rem; }
 }
 @media (max-width: 600px) {
