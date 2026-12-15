@@ -51,6 +51,20 @@ test('switches article text while keeping titles and preserving the choice acros
   expect(screen.getByText(blogPosts[0].content[0])).toBeInTheDocument();
 });
 
+test('renders the AI essay with section headings in both languages', () => {
+  navigate('#/blog/blog-3');
+  render(<App />);
+  const article = within(screen.getByRole('article'));
+  expect(article.getByRole('heading', { level: 1 })).toHaveTextContent("Singularity. We're cooked");
+  expect(article.getAllByRole('heading', { level: 2 })).toHaveLength(12);
+  expect(article.getByRole('heading', { name: /education lost its meaning/i })).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole('button', { name: '한국어' }));
+  expect(article.getAllByRole('heading', { level: 2 })).toHaveLength(12);
+  expect(article.getByRole('heading', { name: '교육은 의미를 잃었다' })).toBeInTheDocument();
+  expect(article.queryByText(/^## /)).not.toBeInTheDocument();
+});
+
 test('localizes the missing-post screen', () => {
   window.localStorage.setItem(LANGUAGE_STORAGE_KEY, 'ko');
   navigate('#/blog/missing');

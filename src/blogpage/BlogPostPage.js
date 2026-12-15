@@ -19,7 +19,11 @@ const BlogPostPage = ({ slug, language, onLanguageChange }) => {
         {post ? (
           <>
             <time className="meta" dateTime={post.date}>{post.date}</time>
-            {post.content.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+            {post.content.map((block, index) =>
+              block.startsWith("## ")
+                ? <h2 key={index}>{block.slice(3)}</h2>
+                : <p key={index}>{block}</p>
+            )}
           </>
         ) : <p>{labels[language].selectPost}</p>}
       </article>
